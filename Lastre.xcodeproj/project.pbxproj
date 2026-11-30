@@ -1,0 +1,88 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    objectVersion = 56;
+    objects = {
+        000000000000000000000020 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemStorage.swift; sourceTree = "<group>"; };
+        000000000000000000000084 = {isa = PBXBuildFile; fileRef = 000000000000000000000020; };
+        00000000000000000000001F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalModels.swift; sourceTree = "<group>"; };
+        000000000000000000000083 = {isa = PBXBuildFile; fileRef = 00000000000000000000001F; };
+        000000000000000000000031 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/UIDriver.swift; sourceTree = "<group>"; };
+        000000000000000000000032 = {isa = PBXBuildFile; fileRef = 000000000000000000000031; };
+        000000000000000000000021 = {isa = PBXFileReference; lastKnownFileType = image.icns; path = Lastre.icns; sourceTree = "<group>"; };
+        000000000000000000000085 = {isa = PBXBuildFile; fileRef = 000000000000000000000021; };
+        000000000000000000000014 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LastreApp.swift; sourceTree = "<group>"; };
+        000000000000000000000078 = {isa = PBXBuildFile; fileRef = 000000000000000000000014; };
+        000000000000000000000015 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+        000000000000000000000079 = {isa = PBXBuildFile; fileRef = 000000000000000000000015; };
+        000000000000000000000016 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scanner.swift; sourceTree = "<group>"; };
+        00000000000000000000007A = {isa = PBXBuildFile; fileRef = 000000000000000000000016; };
+        000000000000000000000017 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileOperations.swift; sourceTree = "<group>"; };
+        00000000000000000000007B = {isa = PBXBuildFile; fileRef = 000000000000000000000017; };
+        000000000000000000000018 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Diagnostics.swift; sourceTree = "<group>"; };
+        00000000000000000000007C = {isa = PBXBuildFile; fileRef = 000000000000000000000018; };
+        000000000000000000000019 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workspace.swift; sourceTree = "<group>"; };
+        00000000000000000000007D = {isa = PBXBuildFile; fileRef = 000000000000000000000019; };
+        00000000000000000000001A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dashboard.swift; sourceTree = "<group>"; };
+        00000000000000000000007E = {isa = PBXBuildFile; fileRef = 00000000000000000000001A; };
+        00000000000000000000001B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageMap.swift; sourceTree = "<group>"; };
+        00000000000000000000007F = {isa = PBXBuildFile; fileRef = 00000000000000000000001B; };
+        00000000000000000000001C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CleanView.swift; sourceTree = "<group>"; };
+        000000000000000000000080 = {isa = PBXBuildFile; fileRef = 00000000000000000000001C; };
+        00000000000000000000001D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondaryViews.swift; sourceTree = "<group>"; };
+        000000000000000000000081 = {isa = PBXBuildFile; fileRef = 00000000000000000000001D; };
+        00000000000000000000001E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestLaunch.swift; sourceTree = "<group>"; };
+        000000000000000000000082 = {isa = PBXBuildFile; fileRef = 00000000000000000000001E; };
+        000000000000000000000001 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Lastre.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        000000000000000000000002 = {isa = PBXGroup; children = (000000000000000000000003, 000000000000000000000004, 000000000000000000000031); sourceTree = "<group>"; };
+        000000000000000000000003 = {isa = PBXGroup; children = (000000000000000000000014, 000000000000000000000015, 000000000000000000000016, 000000000000000000000017, 000000000000000000000018, 000000000000000000000019, 00000000000000000000001A, 00000000000000000000001B, 00000000000000000000001C, 00000000000000000000001D, 00000000000000000000001E, 00000000000000000000001F, 000000000000000000000020, 000000000000000000000021); path = App; sourceTree = "<group>"; };
+        000000000000000000000004 = {isa = PBXGroup; children = (000000000000000000000001); name = Products; sourceTree = "<group>"; };
+        000000000000000000000005 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (000000000000000000000078, 000000000000000000000079, 00000000000000000000007A, 00000000000000000000007B, 00000000000000000000007C, 00000000000000000000007D, 00000000000000000000007E, 00000000000000000000007F, 000000000000000000000080, 000000000000000000000081, 000000000000000000000082, 000000000000000000000083, 000000000000000000000084, 000000000000000000000032); runOnlyForDeploymentPostprocessing = 0; };
+        000000000000000000000022 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (000000000000000000000085); runOnlyForDeploymentPostprocessing = 0; };
+        000000000000000000000006 = {isa = PBXNativeTarget; buildConfigurationList = 000000000000000000000008; buildPhases = (000000000000000000000005, 000000000000000000000022); buildRules = (); dependencies = (); name = Lastre; productName = Lastre; productReference = 000000000000000000000001; productType = "com.apple.product-type.application"; };
+        000000000000000000000007 = {isa = PBXProject; buildConfigurationList = 000000000000000000000009; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en, Base); mainGroup = 000000000000000000000002; productRefGroup = 000000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (000000000000000000000006); };
+        000000000000000000000008 = {isa = XCConfigurationList; buildConfigurations = (00000000000000000000000A, 00000000000000000000000B); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        000000000000000000000009 = {isa = XCConfigurationList; buildConfigurations = (00000000000000000000000C, 00000000000000000000000D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        00000000000000000000000A = {isa = XCBuildConfiguration; name = Debug; buildSettings = {
+            PRODUCT_NAME = Lastre;
+            PRODUCT_BUNDLE_IDENTIFIER = com.walter.lastre;
+            GENERATE_INFOPLIST_FILE = YES;
+            INFOPLIST_KEY_CFBundleDisplayName = "$(PRODUCT_NAME)";
+            INFOPLIST_FILE = App/Info.plist;
+            INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+            INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Lastre measures storage used by files in your Downloads folder.";
+            CODE_SIGN_IDENTITY = "-";
+            MARKETING_VERSION = 1.0;
+            CURRENT_PROJECT_VERSION = 1;
+            SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+            SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+        }; };
+        00000000000000000000000B = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+            PRODUCT_NAME = Lastre;
+            PRODUCT_BUNDLE_IDENTIFIER = com.walter.lastre;
+            GENERATE_INFOPLIST_FILE = YES;
+            INFOPLIST_KEY_CFBundleDisplayName = "$(PRODUCT_NAME)";
+            INFOPLIST_FILE = App/Info.plist;
+            INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+            INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Lastre measures storage used by files in your Downloads folder.";
+            CODE_SIGN_IDENTITY = "-";
+            MARKETING_VERSION = 1.0;
+            CURRENT_PROJECT_VERSION = 1;
+            SWIFT_COMPILATION_MODE = wholemodule;
+            SWIFT_OPTIMIZATION_LEVEL = "-O";
+        }; };
+        00000000000000000000000C = {isa = XCBuildConfiguration; name = Debug; buildSettings = {
+            MACOSX_DEPLOYMENT_TARGET = 15.0;
+            SDKROOT = macosx;
+            SWIFT_VERSION = 6.0;
+            CLANG_ENABLE_MODULES = YES;
+        }; };
+        00000000000000000000000D = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+            MACOSX_DEPLOYMENT_TARGET = 15.0;
+            SDKROOT = macosx;
+            SWIFT_VERSION = 6.0;
+            CLANG_ENABLE_MODULES = YES;
+        }; };
+    };
+    rootObject = 000000000000000000000007;
+}
