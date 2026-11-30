@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256"
+     role="img" aria-labelledby="title">
+  <title id="title">Lastre</title>
+  <rect x="24" y="24" width="208" height="208" rx="48" fill="#202222"/>
+  <path fill="#f8f7f4" transform="translate(42 42) scale(.671875)"
+        d="M48 39H91L103 51V128H150V164H204V203L191 216H48L35 203V52Z M173 106H202L214 118V147H173Z"/>
+</svg>
